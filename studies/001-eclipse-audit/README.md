@@ -30,6 +30,8 @@ The second eclipse occurs 62.2% of the way through the proposed orbit. Using the
 
 [Side-by-side light curves](docs/period-atlas.md#tic-235443083) · [Individual TESS timings](results/TIC235443083-times.csv) · [Timing fit](results/clock413.csv)
 
+**[Follow-up on all nine periods](docs/period-recheck.md)** · Across eight stars, all 15 additional TESS light curves fit the proposed periods better than the Gaia periods. For TIC 235443083, the recheck used existing observations.
+
 ## What the wider search found
 
 - **Period audit.** Of 1,000 regional Gaia candidates, 864 had usable ZTF searches. TESS supported 34 discrepancies. Of 33 with another usable sector, 28 repeated. Nine passed the [two-eclipse checks](docs/methods.md#counts-and-validation).

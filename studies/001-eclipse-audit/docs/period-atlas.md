@@ -2,6 +2,8 @@
 
 **[TIC 235443083](#tic-235443083) shows why the period matters.** Two dips line up at **3.198098 days** and scatter at the Gaia DR4 value of **0.830963 days**. [Compare both folds](../figures/tic-235443083.png) or inspect the [42 accepted TESS timings](../results/TIC235443083-times.csv).
 
+[Follow-up tests for all nine stars](period-recheck.md) · See which periods a fresh search recovered and why three searches favored half an orbit.
+
 These nine systems passed the two-eclipse checks in a regional sample of 1,000 Gaia candidates. Their proposed periods need independent review. Each comparison uses the same measurements twice. The left column uses Gaia DR4’s catalog period. The right uses a two-eclipse fit to ZTF. A narrow dip recurring at the same phase across surveys supports the proposed period. A dispersed cloud can also arise from imperfect detrending, blending or a changing light curve.
 
 [Research overview](../README.md) · [Criteria and limitations](methods.md) · [Machine-readable fits](../catalog/revisions.csv) · [All 34 flags](../catalog/review.csv)
