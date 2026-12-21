@@ -1,5 +1,9 @@
 # Astronomy
 
+Each study pairs findings from public astronomical observations with the data and code needed to check them.
+
+## Study 001 · [Eclipse Audit](studies/001-eclipse-audit/)
+
 **Gaia lists [TIC 438485644](studies/001-eclipse-audit/docs/field-study.md#tic-438485644) as non-variable. Two other telescopes see it dim twice every 20 days.** For [TIC 235443083](studies/001-eclipse-audit/docs/period-atlas.md#tic-235443083), a **3.198-day** orbit fits both eclipses better than the **0.831-day** period in Gaia DR4.
 
 [**7 candidate eclipsing binaries**](studies/001-eclipse-audit/docs/field-catalog.md#seven-candidate-eclipsing-binaries) · [**9 proposed period revisions**](studies/001-eclipse-audit/docs/period-atlas.md) · [**3 timing studies**](studies/001-eclipse-audit/docs/targets.md)
@@ -8,7 +12,7 @@
 
 *Each dot or diamond is an observation. Stacking repeated orbits reveals two dips, A and B. Lower points mean less light.* [Read the plot](studies/001-eclipse-audit/docs/data.md#the-discovery-plot)
 
-## What the observations show
+### What the observations show
 
 **[TIC 438485644 · An eclipse pair Gaia missed](studies/001-eclipse-audit/docs/field-study.md#tic-438485644)**
 
@@ -22,7 +26,7 @@ Using the proposed cycle counts, a fit to [**42 eclipse times**](studies/001-ecl
 
 The source of alert ZTF20aaixazm shows two unequal eclipses every **19.005155 days** in combined ZTF and TESS measurements. Their spacing suggests an eccentric orbit. [Inspect the joint timing fit](studies/001-eclipse-audit/figures/joint-fit.png)
 
-## Study 001 · [Eclipse Audit](studies/001-eclipse-audit/)
+### Scope and limitations
 
 The stars were already cataloged. The proposed findings concern **which stars eclipse and how often**. Seven of the 22 additions to the field survey had no eclipse classification in the records searched. A separate audit of 1,000 Gaia candidates yielded nine proposed period revisions. Both sets are provisional. [Catalog coverage and limits](studies/001-eclipse-audit/docs/sources.md#cross-identification-and-prior-work)
 
