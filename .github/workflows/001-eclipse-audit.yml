@@ -1,0 +1,42 @@
+name: Reproduce Eclipse Audit
+on:
+  push:
+    paths:
+      - 'studies/001-eclipse-audit/**'
+      - '.github/workflows/001-eclipse-audit.yml'
+  pull_request:
+    paths:
+      - 'studies/001-eclipse-audit/**'
+      - '.github/workflows/001-eclipse-audit.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    defaults:
+      run:
+        working-directory: studies/001-eclipse-audit
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Check release inventory and negative cases
+        run: |
+          python verify.py --integrity
+          python -m unittest discover -s tests -v
+          python -O -m unittest discover -s tests -v
+      - name: Install pinned wheels
+        run: |
+          python -m pip install --require-hashes --only-binary=:all: -r requirements.lock
+          python -m pip check
+      - name: Recalculate scores and fits
+        run: python verify.py --full
+      - name: Rebuild the comparison figures
+        run: python render.py build/plots

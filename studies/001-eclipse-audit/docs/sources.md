@@ -1,0 +1,25 @@
+# Observations, provenance and related research
+
+[Research overview](../README.md) · [3,920 public request records](../provenance/requests.csv) · [Data dictionary](data.md)
+
+Snapshot date · 20 December 2026. Each request record has a study label, an input identifier and an HTTPS endpoint. The index includes discovery data, comparison stars, background queries and checks with no matching source. It is a record of requests, not a guarantee of a complete response from every service. Product content can change between releases. The reduced measurements and selections used for the reported numbers are preserved locally.
+
+## Principal data providers
+
+| Source | Use and credit |
+|---|---|
+| [ESA/Gaia/DPAC](https://gea.esac.esa.int/archive/documentation/GDR4/Miscellaneous/sec_credit_and_citation_instructions/) | Gaia DR4 astrometry, variability, eclipse model parameters and epoch photometry. The European Space Agency operates Gaia. The Gaia Data Processing and Analysis Consortium processed the observations with support from its participating national institutions. Cite Gaia Collaboration et al. (2016), [The Gaia mission](https://doi.org/10.1051/0004-6361/201629272), and Gaia Collaboration et al. (2026), *Gaia Data Release 4, content and properties*, listed in the [release papers](https://www.cosmos.esa.int/web/gaia/dr4-papers). |
+| [Zwicky Transient Facility](https://www.ztf.caltech.edu/ztf-public-releases.html) | Public ZTF photometry, alert detections and difference images. The ZTF collaboration operates the survey at Palomar Observatory. IPAC processes and archives the data. The field screen uses DR24. See [IRSA’s ZTF service](https://irsa.ipac.caltech.edu/onlinehelp/ztf/ztf/overview.html) and [release files](https://irsa.ipac.caltech.edu/data/ZTF/lc/lc_dr24/). |
+| [NASA/IPAC Infrared Science Archive](https://irsa.ipac.caltech.edu/) | ZTF, WISE and NEOWISE access. IRSA operates at Caltech under contract to NASA. |
+| [NASA TESS](https://archive.stsci.edu/missions-and-data/tess) | TESS full-frame-image cutouts retrieved via [TESScut](https://mast.stsci.edu/tesscut/). TESS is funded through NASA’s Explorer program. STScI hosts the Mikulski Archive for Space Telescopes (MAST). [Mission acknowledgments](https://archive.stsci.edu/publishing/mission-acknowledgements) and [MAST data citations](https://archive.stsci.edu/publishing/doi) apply to downstream publications. |
+| [Pan-STARRS](https://catalogs.mast.stsci.edu/panstarrs/) | Pan-STARRS1 Survey and its public archive, including comparison-star photometry and historical imaging from the Pan-STARRS project and STScI. |
+| [ESO Science Archive](https://archive.eso.org/cms/eso-data-access-policy.html) | ESO/VLT GIRAFFE, programmes 193.B-0936(F) and 193.B-0936(G). Gaia-ESO survey products and spectra underlie the derived correlation curves for TIC 235491057. ESO data © ESO, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The curves use wavelength selection, cross-correlation and peak fits. The analysis is independent of ESO. |
+| [ALeRCE](https://alerce.science/) and [Fink](https://fink-portal.org/) | Broker access to ZTF alerts, positions and image stamps. Different broker views of the same exposure are not independent observations. |
+
+## Cross-identification and prior work
+
+Catalog checks used the TESS Input Catalog, Gaia DR3 and DR4, [CDS SIMBAD](https://simbad.cds.unistra.fr/simbad/), [VizieR](https://vizier.cds.unistra.fr/), [NASA/IPAC NED](https://ned.ipac.caltech.edu/), [ExoFOP](https://exofop.ipac.caltech.edu/tess/), [OpenAlex](https://openalex.org/), and variable-star tables from ZTF, ATLAS, ASAS-SN and TESS. The International Variable Star Index is operated by the AAVSO. The [VSX snapshot](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=B/vsx) served through VizieR was dated 18 October 2026. A live cross-check was unavailable. Follow [AAVSO usage guidance](https://aavso.org/blog/new-data-usage-guidelines/). Spectral coverage checks also used SDSS, LAMOST and DESI via NOIRLab.
+
+Coverage varies by target. Some names are aliases. Empty cone searches and identifier searches can miss unresolved objects, recent papers and tables without indexed identifiers. Prior eclipsing-binary labels for the 22 additions are recorded in [field.csv](../catalog/field.csv). The nine proposed period revisions concern Gaia DR4 catalog entries.
+
+Relevant comparisons include the [first Gaia eclipsing-binary catalog](https://arxiv.org/abs/2211.00929), [Gaia DR4 period validation](https://gea.esac.esa.int/archive/documentation/GDR4/Data_analysis/chap_cu7var/sec_cu7var_eb/ssec_cu7var_eb_qa.html), [the TESS Ten Thousand catalog](https://arxiv.org/abs/2506.05631) and [a TESS sample of eccentric systems](https://doi.org/10.3847/1538-3881/ae18c4). The software applies established methods including Lomb–Scargle and box least squares via [Astropy](https://www.astropy.org/), numerical routines from NumPy and SciPy, and tabular processing with pandas and DuckDB. Matplotlib generated the figures.
