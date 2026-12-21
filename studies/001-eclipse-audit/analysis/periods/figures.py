@@ -263,11 +263,60 @@ def original():
     save(f, out / "historical-eclipses.png")
 
 
+def highlights():
+    """Compare the two featured stars on common axes, without binning the visits."""
+    left = pd.read_csv("field/confirmed.csv").query("TIC == 438485644").iloc[0]
+    right = pd.read_csv("pairfits.csv").query("TIC == 235443083").iloc[0]
+    source = [
+        (left.TIC, left.P, left.epoch, left.phase,
+         np.load(f"field/z{left.rid}.npy", allow_pickle=False),
+         pd.read_csv(f"field/v{left.rid}.csv")),
+        (right.TIC, right.P_ZTF, right.epoch - 2400000.5, right.phase,
+         np.load(f"phot/z{right.seq}.npy", allow_pickle=False),
+         pd.read_csv("visits.csv").query("seq == @right.seq")),
+    ]
+    navy, light, grey = "#0e2033", "#f4f9ff", "#b3c8db"
+    cyan, gold = "#5bdfd5", "#ffbd71"
+    f, axes = plt.subplots(1, 2, figsize=(11.8, 4.0), facecolor=navy, sharey=True)
+    f.subplots_adjust(left=0.085, right=0.964, top=0.75, bottom=0.24, wspace=0.12)
+    for i, (tic, period, epoch, phase_b, z, g) in enumerate(source):
+        ax = axes[i]
+        ax.set_facecolor(navy)
+        ax.spines[:].set_visible(False)
+        ax.set(xlim=(-0.18, 0.82), ylim=(0.62, -0.105),
+               xticks=[0, 0.2, 0.4, 0.6, 0.8], yticks=[0, 0.2, 0.4, 0.6])
+        ax.tick_params(colors=grey, labelsize=11, pad=6)
+        ax.grid(axis="y", color="#2d465d", lw=0.75)
+        ax.text(0, 1.24, f"TIC {int(tic)}", transform=ax.transAxes, color=light,
+                size=17, weight="bold", va="baseline")
+        ax.text(0, 1.075, f"{period:.6f} days", transform=ax.transAxes,
+                color=cyan, size=13, va="baseline")
+        for x, label in [(0, "A"), (phase_b, "B")]:
+            ax.axvline(x, color="#628299", linestyle=(0, (2, 3)), lw=1, zorder=0)
+            ax.text(x + 0.031, 0.39, label, size=12, color=light, weight="bold")
+
+        def fold(t):
+            return ((t - epoch) / period + 0.18) % 1 - 0.18
+
+        ax.scatter(fold(z[:, 0]), z[:, 1], s=21, color=cyan, alpha=0.8,
+                   linewidths=0, label="ZTF")
+        ax.scatter(fold(g.t), g.dm, s=30, marker="D", color=gold,
+                   edgecolors=navy, linewidths=0.55, label="Gaia")
+    axes[0].set_ylabel("Dimming (mag)", size=12, color=grey, labelpad=8)
+    f.text(0.085, 0.055, "Orbital phase relative to eclipse A", size=12, color=grey)
+    axes[1].legend(loc="lower right", bbox_to_anchor=(0.974, 0.014),
+                   bbox_transform=f.transFigure, frameon=False, ncol=2,
+                   labelcolor=light, markerscale=1.35, fontsize=12,
+                   columnspacing=1.5, handlelength=1, handletextpad=0.45)
+    save(f, out / "discoveries.png")
+
+
 def render():
     for r in pd.read_csv("pairfits.csv").itertuples():
         if r.checked:
             pair(r.seq)
     original()
+    highlights()
 
 
 if __name__ == "__main__":

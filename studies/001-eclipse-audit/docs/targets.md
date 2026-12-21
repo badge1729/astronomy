@@ -2,13 +2,15 @@
 
 [Study overview](../README.md) · [Coordinates and motions](../catalog/field-25.csv) · [Timing measurements](../catalog/timing-pair.csv)
 
-A and B label the two minima. A defines cycle zero. The epoch is a heliocentric Julian date in UTC. Add an integer number of periods to predict A. Add the signed B offset to predict the nearest corresponding B. Rounded values here are for orientation. Use the linked tables for computations.
+The source of a ZTF alert, [TIC 761405666](#tic-761405666), shows a repeating 19-day eclipse pattern. Four surveys support a 7.29-day cycle for [TIC 235338359](#tic-235338359). For [TIC 235491057](#tic-235491057), previously flagged as a possible spectroscopic binary, the proposed eclipse cycle lasts 21.25 days.
 
 | TIC | Period in days | A epoch | B offset in days | Fit |
 |---|---:|---:|---:|---|
-| 761405666 | 19.005155 | 2459217.80868 | −7.75242 | Joint ZTF and TESS |
-| 235338359 | 7.285707 | 2459503.01120 | +3.06023 | ZTF |
-| 235491057 | 21.253131 | 2459202.87021 | −5.71876 | ZTF |
+| [761405666](#tic-761405666) | 19.005155 | 2459217.80868 | −7.75242 | Joint ZTF and TESS |
+| [235338359](#tic-235338359) | 7.285707 | 2459503.01120 | +3.06023 | ZTF |
+| [235491057](#tic-235491057) | 21.253131 | 2459202.87021 | −5.71876 | ZTF |
+
+A and B label the two minima. A defines cycle zero. The epoch is a heliocentric Julian date in UTC. Add an integer number of periods to predict A. Add the signed B offset to predict the nearest corresponding B. Rounded values here are for orientation. Use the linked tables for computations.
 
 ## TIC 761405666
 

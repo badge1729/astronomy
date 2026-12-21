@@ -1,29 +1,41 @@
 # Eclipse Audit
 
-[← Astronomy](../../README.md) · Study 001
+[← Astronomy](../../README.md) · Study 001 · [Reproduce the results](#reproduce-the-results) · [Data and code](#research-files)
 
-**Can an orbital period measured from one telescope predict when a star will dim in another?**
+## Which stars eclipse, and how often?
 
-This study compares eclipse timing in public Zwicky Transient Facility (ZTF), TESS and Gaia observations. It presents **nine candidate revisions to Gaia DR4 periods** from a regional sample of 1,000 eclipsing-binary candidates, plus a separate [field catalog of 25 systems](docs/field-catalog.md). The data, analysis code and offline checks are included.
+| Finding | Strongest evidence |
+|---|---|
+| [**7 possible new eclipse classifications**](docs/field-catalog.md#seven-candidate-eclipsing-binaries) | [TIC 438485644](docs/field-study.md#tic-438485644) repeats every **20.061413 days**. [TIC 235444164](docs/field-study.md#tic-235444164) repeats every **13.149639 days**. For each star, two images from 2012 caught one predicted eclipse. |
+| [**9 proposed Gaia DR4 period revisions**](docs/period-atlas.md) | For [TIC 235443083](docs/period-atlas.md#tic-235443083), the two eclipses align at **3.198098 days**. Gaia lists **0.830963 days**. [Compare both periods](figures/tic-235443083.png). |
+| [**3 targeted timing studies**](docs/targets.md) | [TIC 761405666](docs/targets.md#tic-761405666) shows a 19-day cycle. [TIC 235338359](docs/targets.md#tic-235338359) has observations from four surveys. [TIC 235491057](docs/targets.md#tic-235491057) adds eclipse timing to an existing spectroscopic binary flag. |
 
-[Period atlas](docs/period-atlas.md) · [Field comparison](docs/field-study.md) · [Three target studies](docs/targets.md) · [Methods](docs/methods.md) · [Reproduction guide](docs/reproduce.md)
+All host stars were known. The seven cases lacked an eclipse classification in the [records checked](docs/sources.md#cross-identification-and-prior-work). The classifications and periods are provisional, and earlier reports under other names remain possible.
 
-## One star, two competing periods
+![ZTF and Gaia observations folded on the two proposed periods. Both stars show two dips. Gaia missed the deep eclipses of TIC 438485644.](figures/discoveries.png)
 
-For [TIC 235443083](docs/period-atlas.md#tic-235443083), Gaia DR4 lists 0.830963 days. The same observations line up in two narrow eclipses at **3.198098 days**. A fit to 42 TESS eclipse centers across four sectors gives 3.198088 days using the proposed cycle labels. The two refined estimates differ by about 0.9 seconds.
+*ZTF measurements are circles. Gaia visits are diamonds. The dashed lines mark the fitted eclipse centers. [How to read the figure](docs/data.md#the-discovery-plot)*
 
-![TIC 235443083. The two minima align at the proposed 3.198098-day period in ZTF, Gaia and four TESS sectors.](figures/tic-235443083.png)
+## Evidence for the two leading cases
 
-## Results at a glance
+### TIC 438485644
 
-| Study | Evidence | Interpretation |
-|---|---|---|
-| [Period audit](docs/methods.md) | 864 usable ZTF searches, 34 discrepancies supported by TESS, 28 second-sector repeats and 9 two-eclipse candidates | The 3.4% screening yield applies to the 1,000 regional draws. It cannot establish a catalog-wide error rate. |
-| [Later observations](docs/period-atlas.md) | 35 negative ZTF alerts after the fitting interval, covering 28 eclipse events on six systems | Every retrieved late detection fell in a predicted window. These are selected detections from the same instrument. |
-| [Field search](docs/field-study.md) | 22 additional systems, seven without a prior eclipse classification in the records checked | The matched fields show no evidence for an excess in the target field. |
-| [Targeted timing](docs/targets.md) | A 19.005-day joint fit, a 7.286-day signal across four surveys and a 21.253-day orbit at a previously flagged spectroscopic binary | The three systems have different proper motions. The data do not establish a shared origin. |
+ZTF recorded eclipse A in seven cycles and B in six. The ZTF and TESS timing fits give **20.061413** and **20.061416 days**. The nearest similarly bright star, 8.39 arcseconds away, stays near its usual brightness during both dips. An unresolved companion remains possible.
 
-The 25 field entries comprise the three targeted systems and the 22 additions. The nine proposed revisions belong to the separate audit sample. The hosts are known stellar sources. Identification of an eclipse pattern, a revised period and discovery priority are separate questions. **All proposed classifications and period revisions are provisional.**
+[2012 observations and neighbor check](docs/field-study.md#tic-438485644) · [Field measurements](catalog/field.csv) · [Additional TESS coverage](results/holdout.csv)
+
+### TIC 235443083
+
+The second eclipse occurs 62.2% of the way through the proposed orbit. Using the ZTF cycle counts, a fit to 42 TESS eclipse centers in four sectors gives **3.198088 days**, about 0.91 seconds from the ZTF estimate. The agreement tests timing across instruments and depends on those cycle counts.
+
+[Side-by-side light curves](docs/period-atlas.md#tic-235443083) · [Individual TESS timings](results/TIC235443083-times.csv) · [Timing fit](results/clock413.csv)
+
+## What the wider search found
+
+- **Period audit.** Of 1,000 regional Gaia candidates, 864 had usable ZTF searches. TESS supported 34 discrepancies. Of 33 with another usable sector, 28 repeated. Nine passed the [two-eclipse checks](docs/methods.md#counts-and-validation).
+- **Later detections.** All 35 later ZTF dimming alerts retrieved for six of the nine stars fell in the predicted windows, spanning 28 events. Those alerts sample detections only. [Alert counts by star](docs/period-atlas.md)
+- **Period dependence.** Stars listed at 4 to under 35 days were flagged about 5.3 times as often as those below four days. This exploratory result needs an independent sample. [Selection effects](docs/methods.md#what-the-period-dependence-means)
+- **Field comparison.** The [25 field systems](docs/field-catalog.md#all-25-field-systems) include the three targeted systems and 22 additions. Both field comparisons found [no evidence of a local excess](docs/field-study.md). The three targets also show [no convincing synchronization](docs/targets.md#could-the-stars-be-related).
 
 ## Reproduce the results
 

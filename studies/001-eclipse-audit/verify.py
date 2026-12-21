@@ -15,7 +15,7 @@ from tempfile import TemporaryDirectory
 
 ROOT = Path(__file__).resolve().parent
 # This digest pins the complete inventory, including analysis scripts.
-INVENTORY_SHA256 = "9406eb48e38491ad3c1ea29af5e9e3c04d2772e39597bf3f1c47698a79bd3e3f"
+INVENTORY_SHA256 = "2cbb9e84c9eed40357fc7604a47d80eddf653ebd791e475263f2fdea6dabc566"
 BUNDLES = {
     "field": ("field",),
     "periods": ("audit", "ztf", "tess-a", "tess-b", "tess-repeat"),

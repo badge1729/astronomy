@@ -22,7 +22,7 @@ python verify.py --full
 python render.py build/plots
 ```
 
-Package installation requires a compatible wheel index or local wheel cache. The analyses and tests require no internet, API key or credentials. Verification expands reduced files under a private temporary directory and removes the directory on completion. Reserve at least 500 MB of temporary space in addition to the checkout and Python environment. The renderer requires a new destination directory. It writes nine comparative folds and one historical panel.
+Package installation requires a compatible wheel index or local wheel cache. The analyses and tests require no internet, API key or credentials. Verification expands reduced files under a private temporary directory and removes the directory on completion. Reserve at least 500 MB of temporary space in addition to the checkout and Python environment. The renderer requires a new destination directory. It writes the [two-star discovery plot](data.md#the-discovery-plot), nine comparative folds and one historical panel.
 
 ## What to expect
 

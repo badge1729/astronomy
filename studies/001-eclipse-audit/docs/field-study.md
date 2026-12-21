@@ -1,6 +1,6 @@
 # Do displaced eclipses cluster in the target field?
 
-[Research overview](../README.md) · [All 25 systems](field-catalog.md) · [Detailed selection results](../catalog/field.csv)
+[Research overview](../README.md) · [Seven candidates](field-catalog.md#seven-candidate-eclipsing-binaries) · [All 25 systems](field-catalog.md#all-25-field-systems) · [Detailed selection results](../catalog/field.csv)
 
 Neither comparison shows an excess of the selected binary signals near the three targeted systems. The tests measure the yield of each observing and selection procedure. They cannot determine the intrinsic fraction of all stars in binaries.
 
@@ -31,13 +31,31 @@ Fifteen of the 22 additions already carried a binary eclipse flag or label. Seve
 
 ![Pan-STARRS measurements and simultaneous ZTF photometry of a neighbor](../figures/historical-eclipses.png)
 
-**TIC 438485644 · 20.061413 days.** Two Pan-STARRS y exposures on 2 April 2012 show drops of 0.231 and 0.297 mag. A fixed timing model predicts 0.244 and 0.309 mag. The calibration used 29 and 25 field stars. The near-equal-brightness source 8.39 arcseconds away stays close to baseline during both eclipse types in ZTF. TESS sectors 111 and 1751 also sample the predicted B minimum.
+### TIC 438485644
 
-**TIC 235444164 · 13.149639 days.** On 24 November 2012 the calibrated Pan-STARRS g drops are 0.100 and 0.077 mag, against predictions of 0.088 and 0.069 mag. The exposures have 41 and 40 controls. A Gaia neighbor 2.52 arcseconds away is 3.09 mag fainter in G. Differences between bandpasses limit the inference from that contrast.
+**Gaia DR4 3355808585757710848** · RA 100.31006495° · Dec +13.96875214° · ZTF field 513
+
+Gaia labels this star non-variable. The **20.061413-day** ZTF fit predicts no dip deeper than 0.04 mag at any of Gaia’s 54 visits. ZTF sampled eclipse A on seven cycles and B on six. The TESS fit gives **20.061416 days**. All four retrieved ZTF dimming alerts after the fit interval fall in predicted windows.
+
+Two Pan-STARRS y exposures on 2 April 2012 show drops of 0.231 and 0.297 mag. A fixed timing model predicts 0.244 and 0.309 mag. The calibration used 29 and 25 field stars. The near-equal-brightness source 8.39 arcseconds away stays close to baseline during both eclipse types in ZTF. TESS sectors 111 and 1751 also sample the predicted B minimum.
+
+[See both eclipses and the nearby star](../figures/historical-eclipses.png) · [ZTF and TESS fits](../catalog/field.csv) · [Gaia sampling](../figures/discoveries.png)
+
+### TIC 235444164
+
+**Gaia DR4 3157351993985007616** · RA 104.02817478° · Dec +8.40498038° · ZTF field 514
+
+The proposed **13.149639-day** period accounts for eclipses missed by the 26.299-day trial. The TESS fit gives **13.149596 days**. Three Gaia visits fall where the model predicts dimming above 0.04 mag. All three show dimming above that threshold.
+
+On 24 November 2012 the calibrated Pan-STARRS g drops are 0.100 and 0.077 mag, against predictions of 0.088 and 0.069 mag. The exposures have 41 and 40 controls. A Gaia neighbor 2.52 arcseconds away is 3.09 mag fainter in G. Differences between bandpasses limit the inference from that contrast.
 
 Each Pan-STARRS pair samples one event. Both stars may still have unresolved companions. The historical measurements were compared to fixed schedules. The passbands and eclipse depths can differ between surveys.
 
-**TIC 235552187 · 46.431905 days.** Six observed TESS minima and four intervening flat windows favor twice the initial 23.216-day trial. The longer period lies outside the comparison range. The second dip lacks a corresponding difference alert and a sector 72 difference maximum is off center. Additional Pan-STARRS and TESS coverage did not supply a useful new event. Sparse infrared observations are inconclusive.
+[Compare the historical exposures](../figures/historical-eclipses.png) · [Photometry](../results/legacy.csv)
+
+### TIC 235552187
+
+**46.431905 days.** Six observed TESS minima and four intervening flat windows favor twice the initial 23.216-day trial. The longer period lies outside the comparison range. The second dip lacks a corresponding difference alert and a sector 72 difference maximum is off center. Additional Pan-STARRS and TESS coverage did not supply a useful new event. Sparse infrared observations are inconclusive.
 
 ![The 23.216-day trial predicts intervening events that TESS did not see](../figures/alias-test.png)
 

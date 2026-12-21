@@ -1,13 +1,15 @@
 # Nine candidate orbital period revisions
 
-Each comparison uses the same measurements twice. The left column uses Gaia DR4’s catalog period. The right uses a two-eclipse fit to ZTF. A narrow dip recurring at the same phase across surveys supports the proposed period. A dispersed cloud can also arise from imperfect detrending, blending or a changing light curve.
+**[TIC 235443083](#tic-235443083) shows why the period matters.** Two dips line up at **3.198098 days** and scatter at the Gaia DR4 value of **0.830963 days**. [Compare both folds](../figures/tic-235443083.png) or inspect the [42 accepted TESS timings](../results/TIC235443083-times.csv).
+
+These nine systems passed the two-eclipse checks in a regional sample of 1,000 Gaia candidates. Their proposed periods need independent review. Each comparison uses the same measurements twice. The left column uses Gaia DR4’s catalog period. The right uses a two-eclipse fit to ZTF. A narrow dip recurring at the same phase across surveys supports the proposed period. A dispersed cloud can also arise from imperfect detrending, blending or a changing light curve.
 
 [Research overview](../README.md) · [Criteria and limitations](methods.md) · [Machine-readable fits](../catalog/revisions.csv) · [All 34 flags](../catalog/review.csv)
 
 | TIC | Gaia days | ZTF days | Phase B | ZTF cycles A / B | Later alerts |
 |---|---:|---:|---:|---:|---:|
-| [46950309](#tic-46950309) | 8.181608 | 3.016368 | 0.5011 | 5 / 7 | — |
 | [235443083](#tic-235443083) | 0.830963 | 3.198098 | 0.6220 | 5 / 3 | 0 |
+| [46950309](#tic-46950309) | 8.181608 | 3.016368 | 0.5011 | 5 / 7 | — |
 | [235352094](#tic-235352094) | 0.823894 | 3.218733 | 0.4989 | 22 / 20 | 6 |
 | [84322032](#tic-84322032) | 2.452789 | 3.436561 | 0.5003 | 18 / 22 | 8 |
 | [64728462](#tic-64728462) | 4.192287 | 3.797240 | 0.4360 | 11 / 17 | 0 |
@@ -20,18 +22,6 @@ The cycle counts refer to different sampled eclipse cores. A dash marks unavaila
 
 Across the eight systems with a usable series, 180 negative alerts fell in the model windows. Thirty-five of them covered 28 distinct eclipse events on six stars after the fitted series ended. This measures timing agreement conditional on a negative detection. It does not measure the fraction of predicted eclipses that were actually observed.
 
-## TIC 46950309
-
-Gaia DR4 3372133649071092608 · ICRS 97.39209694°, +18.96420654° · G 15.37
-
-**3.01636750 ± 0.00002458 days** from ZTF. The fitted depths are 0.372 and 0.132 mag. The validation uses TESS sectors 43 and 44. Gaia recorded dimming of at least 0.04 mag at 4 of 4 visits where the model predicts that depth.
-
-The two eclipses have quite different depths. A TESS input list also contains the source. ATLAS lists a dubious signal at 5.887811 days. No usable negative-alert history was recovered.
-
-![TIC 46950309 folded at 8.181608 and 3.016368 days](../figures/tic-46950309.png)
-
-[Return to the table](#nine-candidate-orbital-period-revisions)
-
 ## TIC 235443083
 
 Gaia DR4 3157477402730502656 · ICRS 104.01690526°, +8.86720248° · G 16.49
@@ -41,6 +31,18 @@ Gaia DR4 3157477402730502656 · ICRS 104.01690526°, +8.86720248° · G 16.49
 The second dip occurs far from half a cycle. A separate timing regression on 42 TESS eclipse centers from sectors 6, 33, 87 and 111 gives 3.198087859 ± 0.000001697 days. Its cycle labels follow the ZTF solution. The two fitted periods differ by about 0.91 seconds. A change in separation between eclipses reaches only 1.7 formal standard errors.
 
 ![TIC 235443083 folded at 0.830963 and 3.198098 days](../figures/tic-235443083.png)
+
+[Return to the table](#nine-candidate-orbital-period-revisions)
+
+## TIC 46950309
+
+Gaia DR4 3372133649071092608 · ICRS 97.39209694°, +18.96420654° · G 15.37
+
+**3.01636750 ± 0.00002458 days** from ZTF. The fitted depths are 0.372 and 0.132 mag. The validation uses TESS sectors 43 and 44. Gaia recorded dimming of at least 0.04 mag at 4 of 4 visits where the model predicts that depth.
+
+The two eclipses have quite different depths. A TESS input list also contains the source. ATLAS lists a dubious signal at 5.887811 days. No usable negative-alert history was recovered.
+
+![TIC 46950309 folded at 8.181608 and 3.016368 days](../figures/tic-46950309.png)
 
 [Return to the table](#nine-candidate-orbital-period-revisions)
 

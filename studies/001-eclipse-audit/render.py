@@ -1,4 +1,4 @@
-"""Rebuild the nine comparative folds and the historical comparison outside the source tree."""
+"""Rebuild the discovery overview, nine period comparisons and the historical checks."""
 
 import argparse
 import csv
@@ -28,6 +28,11 @@ def main():
             ids = {r["seq"] for r in csv.DictReader(fp) if r["TIC"] in tics}
         for key in BUNDLES["periods"]:
             unpack(ROOT / "evidence" / (key + ".zip"), wd, budget, ids)
+        field = wd / "field"
+        field.mkdir()
+        # This directory has its own filenames but shares the total size limit.
+        field_budget = {"remaining": budget["remaining"], "names": set()}
+        unpack(ROOT / "evidence/field.zip", field, field_budget)
         env = dict(os.environ, MPLBACKEND="Agg", MPLCONFIGDIR=str(wd / "mpl"))
         subprocess.run(
             [sys.executable, "-I", "-B", str(ROOT / "analysis/periods/figures.py")],
@@ -35,11 +40,13 @@ def main():
             env=env,
             check=True,
         )
-        names = {f"tic-{k}.png" for k in tics} | {"historical-eclipses.png"}
-        if {f.name for f in (wd / "fig").glob("*.png")} != names or len(names) != 10:
+        names = {f"tic-{k}.png" for k in tics} | {
+            "historical-eclipses.png", "discoveries.png"
+        }
+        if {f.name for f in (wd / "fig").glob("*.png")} != names or len(names) != 11:
             raise ValueError("Missing comparison plot")
         shutil.copytree(wd / "fig", dest)
-        print("Wrote 10 figures to", dest)
+        print("Wrote 11 figures to", dest)
 
 
 if __name__ == "__main__":

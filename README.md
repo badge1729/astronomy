@@ -1,18 +1,32 @@
 # Astronomy
 
-Reproducible studies of public astronomical observations. Each study includes the measurements behind its claims, the analysis code, and instructions for checking the results.
+**Gaia lists [TIC 438485644](studies/001-eclipse-audit/docs/field-study.md#tic-438485644) as non-variable. Two other telescopes see it dim twice every 20 days.** For [TIC 235443083](studies/001-eclipse-audit/docs/period-atlas.md#tic-235443083), a **3.198-day** orbit fits both eclipses better than the **0.831-day** period in Gaia DR4.
 
-## 001 · [Eclipse Audit](studies/001-eclipse-audit/)
+[**7 candidate eclipsing binaries**](studies/001-eclipse-audit/docs/field-catalog.md#seven-candidate-eclipsing-binaries) · [**9 proposed period revisions**](studies/001-eclipse-audit/docs/period-atlas.md) · [**3 timing studies**](studies/001-eclipse-audit/docs/targets.md)
 
-**Which orbital period predicts when a star will dim?** ZTF and TESS light curves support nine candidate revisions to Gaia DR4 periods in a regional sample of 1,000 eclipsing-binary candidates. A separate study of 25 systems tests whether the target field contains an unusual concentration of binaries.
+![TIC 438485644 and TIC 235443083 each show two dips in ZTF measurements. The Gaia visits miss the deep dips on the left and sample dimming on the right.](studies/001-eclipse-audit/figures/discoveries.png)
 
-For TIC 235443083, the proposed 3.198098-day orbit aligns two eclipses across four TESS sectors. The panels below compare it with the 0.830963-day catalog period using the same observations.
+*Each dot or diamond is an observation. Stacking repeated orbits reveals two dips, A and B. Lower points mean less light.* [Read the plot](studies/001-eclipse-audit/docs/data.md#the-discovery-plot)
 
-![Eclipse timing for TIC 235443083 at two competing periods](studies/001-eclipse-audit/figures/tic-235443083.png)
+## What the observations show
 
-[Nine period comparisons](studies/001-eclipse-audit/docs/period-atlas.md) · [Field catalog](studies/001-eclipse-audit/docs/field-catalog.md) · [Methods and limits](studies/001-eclipse-audit/docs/methods.md) · [Reproduce the analysis](studies/001-eclipse-audit/docs/reproduce.md)
+**[TIC 438485644 · An eclipse pair Gaia missed](studies/001-eclipse-audit/docs/field-study.md#tic-438485644)**
 
-The proposed classifications and period changes are provisional. The study distinguishes signals measured independently across surveys from checks that reuse the same data.
+The Zwicky Transient Facility (ZTF) and NASA’s TESS satellite both recover a **20.0614-day** cycle. None of Gaia’s 54 visits fell where the model predicts more than 0.04 magnitudes of dimming. Two Pan-STARRS images from 2012 caught the star fading on schedule. [See the historical measurements and nearby star](studies/001-eclipse-audit/figures/historical-eclipses.png)
+
+**[TIC 235443083 · A different orbital period](studies/001-eclipse-audit/docs/period-atlas.md#tic-235443083)**
+
+Using the proposed cycle counts, a fit to [**42 eclipse times**](studies/001-eclipse-audit/results/TIC235443083-times.csv) from four TESS sectors gives a period just **0.91 seconds** shorter than the ZTF estimate. [Compare the same observations at both periods](studies/001-eclipse-audit/figures/tic-235443083.png)
+
+**[TIC 761405666 · A repeating pattern behind an alert](studies/001-eclipse-audit/docs/targets.md#tic-761405666)**
+
+The source of alert ZTF20aaixazm shows two unequal eclipses every **19.005155 days** in combined ZTF and TESS measurements. Their spacing suggests an eccentric orbit. [Inspect the joint timing fit](studies/001-eclipse-audit/figures/joint-fit.png)
+
+## Study 001 · [Eclipse Audit](studies/001-eclipse-audit/)
+
+The stars were already cataloged. The proposed findings concern **which stars eclipse and how often**. Seven of the 22 additions to the field survey had no eclipse classification in the records searched. A separate audit of 1,000 Gaia candidates yielded nine proposed period revisions. Both sets are provisional. [Catalog coverage and limits](studies/001-eclipse-audit/docs/sources.md#cross-identification-and-prior-work)
+
+[All 25 field systems](studies/001-eclipse-audit/docs/field-catalog.md#all-25-field-systems) · [Do they cluster?](studies/001-eclipse-audit/docs/field-study.md) · [How the nine were selected](studies/001-eclipse-audit/docs/methods.md) · [Reproduce the analysis](studies/001-eclipse-audit/docs/reproduce.md)
 
 ### Check the research files
 

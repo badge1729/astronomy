@@ -1,8 +1,26 @@
 # Field catalog
 
-The 25 entries are the three targets studied individually and the 22 systems from the extended field search. The [field study](field-study.md) gives the selection and control-field comparison. The [target notes](targets.md) give the detailed timing fits.
+[Study overview](../README.md) · [All 25 systems](#all-25-field-systems) · [Targeted studies](targets.md) · [Detailed measurements](../catalog/field.csv)
 
-**Prior status** reports the classification search at the study date. “No label found” means no eclipsing-binary classification was recovered in the records searched. Earlier photometry, alerts and other classifications can exist. None of these labels establishes discovery priority.
+## Seven candidate eclipsing binaries
+
+These seven stars showed repeated dips in the field search. We found no previous eclipse classification for them in the [catalogs checked](sources.md#cross-identification-and-prior-work). Earlier alerts and other variability labels exist. Discovery priority remains open.
+
+| TIC | Period (days) | Evidence and remaining questions |
+|---|---:|---|
+| [**438485644**](field-study.md#tic-438485644) | 20.061413 | Gaia labels it non-variable. TESS sampled seven windows of each eclipse type. A 2012 Pan-STARRS event agrees with the schedule. |
+| [**235444164**](field-study.md#tic-235444164) | 13.149639 | The 26.299-day trial misses alternate eclipses. TESS, ZTF and a 2012 Pan-STARRS event support the shorter period. |
+| 291696837 | 6.735993 | ZTF sampled the two minima on 19 and 13 cycles. All 41 retrieved dimming alerts match the schedule. Gaia class S. |
+| 292280446 | 7.290033 | All four later ZTF alerts match. The TESS signal is weak in individual exposures. Gaia labels variability as possible. |
+| 308382708 | 18.333149 | Eight later alerts match. The star appears in an unvetted TESS input list, and the second eclipse has the largest alert position offset in this sample. |
+| 291298372 | 16.967218 | TESS recorded only one complete interval between B eclipses. A nearby ASAS-SN source has a tentative rotation label. |
+| [235552187](field-study.md#tic-235552187) | 46.431905 | Six TESS dips favor twice the initial period. A displaced signal in sector 72 leaves source attribution uncertain. Gaia class SOLARLIKE. |
+
+[2012 photometry and neighbor checks](field-study.md#archival-tests) · [Positions and motions](../catalog/field-25.csv) · [Selection and comparison fields](field-study.md)
+
+## All 25 field systems
+
+The [three targeted systems](targets.md) and 22 additions appear once each. Of the 22, 15 had prior eclipsing-binary flags or labels and seven appear above. “No label found” refers to the records checked at the study date. The [nine period revisions](period-atlas.md) come from a separate sample.
 
 | TIC | Gaia DR4 | Period (days) | ZTF field | Prior status |
 |---|---|---:|---:|---|
@@ -31,17 +49,3 @@ The 25 entries are the three targets studied individually and the 22 systems fro
 | 291965085 | 3116023203025640192 | 7.427493 | 461 | EB flag or label |
 | 291873745 | 3116239982911907200 | 15.036702 | 461 | EB flag or label |
 | 291298372 | 3115893842907213312 | 16.967218 | 461 | No label found |
-
-## Seven systems without a recovered eclipse classification
-
-| TIC | Interpretation and cautions |
-|---|---|
-| 235444164 | Trial 26.299-day period missed alternate A eclipses. ZTF BLS and TESS support half that period. |
-| 235552187 | Trial 23.216-day period failed the alternating-cycle test. Gaia class SOLARLIKE. No in-window B alert. One off-center TESS peak in sector 72. |
-| 308382708 | In the unvetted TESS Ten Thousand input list. Largest median-coordinate offset of the B alerts in this set. |
-| 438485644 | Gaia NON_VARIABLE. No Gaia visit in a predicted dip. Both TESS sequences recur in multiple sectors. |
-| 291696837 | Gaia classification S. No prior EB label found in checked records. |
-| 292280446 | Gaia POSSIBLE. Relatively weak TESS dimming per individual cadence. |
-| 291298372 | Nearby ASAS-SN entry marked ROT uncertain. One complete TESS interval from two B eclipses. Only one A. |
-
-[Positions and motions](../catalog/field-25.csv) · [Detailed measurements and caveats](../catalog/field.csv)

@@ -2,6 +2,12 @@
 
 [Overview](../README.md) · [Provenance](sources.md) · [Reproduction](reproduce.md)
 
+## The discovery plot
+
+The [two-star overview](../figures/discoveries.png) shows every reduced ZTF point and Gaia visit for [TIC 438485644](field-study.md#tic-438485644) and [TIC 235443083](period-atlas.md#tic-235443083). Each panel covers one proposed orbit, starting 0.18 cycles before eclipse A. Divide elapsed time from the fitted A epoch by the ZTF period and wrap the result into that interval. The dashed lines mark the two fitted centers. A larger magnitude residual means a fainter star and appears lower on the plot.
+
+The left panel uses 1,415 ZTF points and 54 Gaia visits from the field archive. The right panel uses 221 ZTF points and 50 Gaia visits from the period audit. No observations are averaged into phase bins here. Distinct filters can give different eclipse depths. The [period comparison](../figures/tic-235443083.png) adds TESS and shows the alternative Gaia period.
+
 ## Conventions
 
 Positions are ICRS degrees at Gaia DR4 epoch 2017.5 unless a survey table labels a different epoch. Parallaxes are in milliarcseconds and proper motions are in milliarcseconds per year. Keep Gaia source, alert and ZTF object identifiers as text or exact integers. Never convert them to floating point. Public Gaia ID columns include a catalog prefix to prevent rounding in spreadsheet applications.
