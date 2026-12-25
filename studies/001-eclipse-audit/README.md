@@ -8,7 +8,7 @@
 |---|---|
 | [**7 possible new eclipse classifications**](docs/field-catalog.md#seven-candidate-eclipsing-binaries) | [TIC 438485644](docs/field-study.md#tic-438485644) repeats every **20.061413 days**. [TIC 235444164](docs/field-study.md#tic-235444164) repeats every **13.149639 days**. For each star, two images from 2012 caught one predicted eclipse. |
 | [**9 proposed Gaia DR4 period revisions**](docs/period-atlas.md) | For [TIC 235443083](docs/period-atlas.md#tic-235443083), the two eclipses align at **3.198098 days**. Gaia lists **0.830963 days**. [Compare both periods](figures/tic-235443083.png). |
-| [**3 targeted timing studies**](docs/targets.md) | [TIC 761405666](docs/targets.md#tic-761405666) shows a 19-day cycle. [TIC 235338359](docs/targets.md#tic-235338359) has observations from four surveys. [TIC 235491057](docs/targets.md#tic-235491057) adds eclipse timing to an existing spectroscopic binary flag. |
+| [**3 targeted timing studies**](docs/targets.md) | [TIC 761405666](docs/targets.md#tic-761405666) shows a 19-day cycle. [December 9 TESS observations](docs/dec09.md) show a dip at the expected time in a crowded field. [TIC 235338359](docs/targets.md#tic-235338359) has observations from four surveys. [TIC 235491057](docs/targets.md#tic-235491057) adds eclipse timing to an existing spectroscopic binary flag. |
 
 All host stars were known. The seven cases lacked an eclipse classification in the [records checked](docs/sources.md#cross-identification-and-prior-work). The classifications and periods are provisional, and earlier reports under other names remain possible.
 

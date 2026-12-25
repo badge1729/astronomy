@@ -14,6 +14,8 @@ A and B label the two minima. A defines cycle zero. The epoch is a heliocentric 
 
 ## TIC 761405666
 
+**[December 9 follow-up](dec09.md)** / Both TESS reductions show dimming at the expected time. Nearby stars share the same pixels. The snapshot ends before the December 21 forecast.
+
 Gaia DR4 3159024930987511168 · RA 103.26111342° · Dec +10.63303981°
 
 The joint period is **19.005155 ± 0.000090 days**. The two minima have durations of about 5.35 and 3.74 hours. The fit uses 116 selected ZTF samples and 1,844 TESS cadences around the minima. The uncertainty comes from omitting each of 56 observing blocks in turn. A common timing model allows separate amplitudes in the two instruments. The fitted B phase of 0.592 differs from half an orbit, which favors an eccentric interpretation.
